@@ -1,0 +1,11 @@
+[
+  {
+    "id": "wikimedia-commons-demo",
+    "name": "Wikimedia Commons Demo",
+    "description": "Plays a public-domain silent film from Wikimedia Commons.",
+    "version": "1.0.0",
+    "filename": "providers/demo.js",
+    "supportedTypes": ["movie"],
+    "enabled": true
+  }
+]
