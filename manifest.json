@@ -1,13 +1,17 @@
-[
-  {
-    "id": "wikimedia-commons-demo",
-    "name": "Wikimedia Commons Demo",
-    "description": "Finds full films marked as public domain on Wikimedia Commons.",
-    "version": "1.1.0",
-    "filename": "providers/demo.js",
-    "supportedTypes": [
-      "movie"
-    ],
-    "enabled": true
-  }
-]
+{
+  "name": "Wikimedia Commons Demo",
+  "version": "1.1.0",
+  "scrapers": [
+    {
+      "id": "wikimedia-commons-demo",
+      "name": "Wikimedia Commons Demo",
+      "description": "Finds full films marked as public domain on Wikimedia Commons.",
+      "version": "1.1.0",
+      "filename": "providers/demo.js",
+      "supportedTypes": [
+        "movie"
+      ],
+      "enabled": true
+    }
+  ]
+}
