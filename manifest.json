@@ -2,10 +2,12 @@
   {
     "id": "wikimedia-commons-demo",
     "name": "Wikimedia Commons Demo",
-    "description": "Plays a public-domain silent film from Wikimedia Commons.",
-    "version": "1.0.0",
+    "description": "Finds full films marked as public domain on Wikimedia Commons.",
+    "version": "1.1.0",
     "filename": "providers/demo.js",
-    "supportedTypes": ["movie"],
+    "supportedTypes": [
+      "movie"
+    ],
     "enabled": true
   }
 ]
